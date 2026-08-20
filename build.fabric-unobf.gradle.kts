@@ -56,12 +56,13 @@ dependencies {
     implementation("net.fabricmc:fabric-loader:${property("deps.fabric")}")
     implementation("net.fabricmc.fabric-api:fabric-api:${property("deps.fabric-api")}")
 
-    //
+    //modmenu
+    implementation("com.terraformersmc:modmenu:${property("deps.modmenu")}")
 }
 
 tasks {
     processResources {
-        exclude("**/neoforge.mods.toml", "**/mods.toml", "**/icon-neoforge.png", "**/*.accesswidener")
+        exclude("**/neoforge.mods.toml", "**/mods.toml", "**/*.accesswidener")
     }
 }
 

@@ -64,7 +64,7 @@ dependencies {
 
 tasks {
     processResources {
-        exclude("**/fabric.mod.json", "**/mods.toml", "**/icon-fabric.png", "**/*.accesswidener")
+        exclude("**/fabric.mod.json", "**/mods.toml", "**/*.accesswidener")
     }
 
     jar {

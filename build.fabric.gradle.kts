@@ -64,7 +64,7 @@ dependencies {
 
 tasks {
     processResources {
-        exclude("**/neoforge.mods.toml", "**/mods.toml", "**/icon-neoforge.png", "**/*.accesswidener", "**/*.mcmeta")
+        exclude("**/neoforge.mods.toml", "**/mods.toml", "**/*.accesswidener", "**/*.mcmeta")
     }
 
     register<Copy>("buildAndCollect") {
